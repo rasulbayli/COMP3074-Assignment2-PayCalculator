@@ -57,3 +57,5 @@ ui-dump.bat
 ui.log
 ui.xml
 demo-*.bat
+*.zip
+push2.log
