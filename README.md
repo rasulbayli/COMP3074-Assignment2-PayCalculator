@@ -20,6 +20,7 @@ A React Native (Expo) version of the Assignment 1 pay calculator, with a navigat
 ## Project structure
 ```
 App.js                       Drawer navigator (Main + About)
+src/components/CustomDrawer.js  Drawer menu (Main / About items)
 src/screens/MainScreen.js    Inputs, validation, results (React state)
 src/screens/AboutScreen.js   Name, student ID, back button
 src/utils/payCalculator.js   Pure calculation + parsing helpers
@@ -35,7 +36,15 @@ src/config/student.js        Name and student ID shown on About
    ```
 3. Press **a** in the terminal to open the app in Expo Go on the running emulator.
 
-Alternatively, build and install a native debug app: `npx expo run:android`.
+On Windows you can simply double-click **run-android.bat** – it starts the first emulator, installs packages and opens the app in Expo Go.
+
+### Build with Gradle in Android Studio
+The native Android project is in `android/` (generated with `npx expo prebuild`).
+1. Run `npm install` in the project root once (Gradle uses `node_modules`).
+2. Open the `android` folder in Android Studio. On Windows, double-click **build-in-android-studio.bat**: it copies the project to `C:\pc` first, because React Native's C++ build breaks the 260-character path limit in deep folders.
+3. Wait for Gradle sync, pick the emulator and press **Run ▶**.
+
+The debug build bundles the JavaScript (`debuggableVariants = []` in `android/app/build.gradle`), so it runs without a Metro server.
 
 ## Test values
 | Hours | Rate | Tax % | Pay | Overtime | Total | Tax |

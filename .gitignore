@@ -38,4 +38,22 @@ yarn-error.*
 
 # generated native folders
 /ios
-/android
+install.log
+
+# Android Studio
+.idea/
+*.iml
+demo.mp4
+.claude/
+push.log
+gradle-check.*
+autolink*
+copy.log
+open-in-android-studio.bat
+record-demo.bat
+start-emulator.bat
+emulator.log
+ui-dump.bat
+ui.log
+ui.xml
+demo-*.bat
